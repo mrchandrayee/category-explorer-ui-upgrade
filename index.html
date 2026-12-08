@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5f6fb"><title>Category Explorer UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero-heading">
+    <h1>CATEGORY EXPLORER UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <h2 class="demo-title">BASIC CATEGORY EXPLORER UI</h2>
+  <section class="explorer basic-explorer" aria-label="Basic photography category explorer">
+    <header class="explorer-head">
+      <div class="brand-icon">▧</div>
+      <div><h3>Photography Categories</h3><p>Explore our curated photo collections</p></div>
+    </header>
+    <div class="explorer-content">
+      <div class="collection-panel">
+        <div class="panel-heading"><h4>Collections</h4><span class="count">04</span></div>
+        <div class="category-grid" id="basicCategories">
+          <button class="category-option active" data-category="nature"><img src="assets/nature.svg" alt=""><span>Nature</span><b>›</b></button>
+          <button class="category-option" data-category="portraits"><img src="assets/portraits.svg" alt=""><span>Portraits</span><b>›</b></button>
+          <button class="category-option" data-category="architecture"><img src="assets/architecture.svg" alt=""><span>Architecture</span><b>›</b></button>
+          <button class="category-option" data-category="lifestyle"><img src="assets/lifestyle.svg" alt=""><span>Lifestyle</span><b>›</b></button>
+        </div>
+      </div>
+      <article class="story-card basic-story" id="basicStory">
+        <img class="story-image" src="assets/nature.svg" alt="Serene mountain lake">
+        <div class="story-copy"><span class="story-category">Nature</span><h3>Serene Mountain Lake</h3><p>Discover the beauty of untouched landscapes and peaceful moments in nature.</p><button class="read-more">Read More <span>›</span></button></div>
+      </article>
+    </div>
+  </section>
+
+  <h2 class="demo-title premium-title"><span>FOLLOW FOR MORE UI INSPIRATION</span><br>PREMIUM CATEGORY EXPLORER UI</h2>
+  <section class="explorer premium-explorer" aria-label="Premium photography category explorer">
+    <header class="explorer-head">
+      <div class="brand-icon premium-icon">▧</div>
+      <div><h3>Photography Categories</h3><p>Explore our curated photo collections</p></div>
+      <span class="visual-badge"><i></i> VISUAL STORIES</span>
+    </header>
+    <div class="explorer-content">
+      <div class="collection-panel">
+        <div class="panel-heading"><h4>Collections</h4><span class="count premium-count">04</span></div>
+        <div class="category-grid" id="premiumCategories">
+          <button class="category-option active" data-category="nature"><img src="assets/nature.svg" alt=""><span><strong>Nature</strong><small>Landscapes & Earth</small></span><b>›</b></button>
+          <button class="category-option" data-category="portraits"><img src="assets/portraits.svg" alt=""><span><strong>Portraits</strong><small>People & expressions</small></span><b>›</b></button>
+          <button class="category-option" data-category="architecture"><img src="assets/architecture.svg" alt=""><span><strong>Architecture</strong><small>Design & structures</small></span><b>›</b></button>
+          <button class="category-option" data-category="lifestyle"><img src="assets/lifestyle.svg" alt=""><span><strong>Lifestyle</strong><small>Everyday moments</small></span><b>›</b></button>
+        </div>
+        <div class="story-tip"><span>✧</span><p>Every frame tells a different story.</p></div>
+      </div>
+      <article class="story-card premium-story" id="premiumStory">
+        <div class="image-wrap">
+          <img class="story-image" src="assets/nature.svg" alt="Serene mountain lake">
+          <span class="featured-pill">✦ FEATURED STORY</span><span class="story-counter">01 / 04</span>
+          <span class="image-caption">Where beauty meets tranquility.</span>
+        </div>
+        <div class="story-copy">
+          <div class="story-meta"><span class="story-category">Nature</span><span>PHOTO COLLECTION</span></div>
+          <h3>Serene Mountain Lake</h3>
+          <p>Discover the beauty of untouched landscapes and peaceful moments in nature. A collection of inspiring scenes captured around the world.</p>
+          <div class="story-footer"><span>Photography&nbsp; | &nbsp;Curated Stories</span><button class="read-more">Read Story <span>➜</span></button></div>
+        </div>
+      </article>
+    </div>
+    <footer class="explorer-foot"><span>✧ &nbsp; HANDPICKED COLLECTIONS</span><span>EXPLORE • DISCOVER • INSPIRE</span></footer>
+  </section>
+
+  <section class="code-preview" aria-label="Code preview">
+    <div class="code-panel"><div class="code-top"><i></i><i></i><i></i><span>HTML</span></div><pre><code>&lt;section class="category-explorer"&gt;
+  &lt;header class="explorer-head"&gt;
+    &lt;h3&gt;Photography Categories&lt;/h3&gt;
+  &lt;/header&gt;
+  &lt;div class="category-grid"&gt;
+    &lt;button class="category-option"
+      data-category="nature"&gt;
+      &lt;img src="assets/nature.svg" alt=""&gt;
+      &lt;span&gt;Nature&lt;/span&gt;
+    &lt;/button&gt;
+  &lt;/div&gt;
+  &lt;article class="story-card"&gt;
+    &lt;img class="story-image" src="assets/nature.svg"&gt;
+    &lt;h3&gt;Serene Mountain Lake&lt;/h3&gt;
+    &lt;button class="read-more"&gt;Read More&lt;/button&gt;
+  &lt;/article&gt;
+&lt;/section&gt;</code></pre></div>
+    <div class="code-side">
+      <div class="code-panel"><div class="code-top"><i></i><i></i><i></i><span>CSS</span></div><pre><code>.category-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 10px;
+}
+.category-option.active {
+  background: #f0f3ff;
+  border-color: #647cf7;
+}
+.story-card {
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+}</code></pre></div>
+      <div class="code-panel"><div class="code-top"><i></i><i></i><i></i><span>JAVASCRIPT</span></div><pre><code>buttons.forEach(button =&gt; {
+  button.addEventListener("click", () =&gt; {
+    selectCategory(button.dataset.category);
+  });
+});</code></pre></div>
+    </div>
+  </section>
+  <footer class="page-footer">FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
